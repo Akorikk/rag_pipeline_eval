@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     openai_api_key: str = ""
     tavily_api_key: str = ""
     pinecone_api_key: str = ""
-    pinecone_index_name: str = "fde-agentic-rag"
+    pinecone_index_name: str = "fde-hr-policy-rag"
     pinecone_namespace: str = "company-hr-kb"
     embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
     openai_model: str = "openai/gpt-oss-20b"
